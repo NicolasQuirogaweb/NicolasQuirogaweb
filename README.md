@@ -9,7 +9,7 @@ I build web products end to end, from the first conversation with the client to 
 ## 🔨 What I'm working on
 
 - **Riderlab** — co-founder (frontend, product and design) of a web editor where bands, DJs and sound engineers build their technical rider: stage plot, input list and monitor mixes, exported to PDF, Word, PNG and Markdown. Working MVP in a test environment: [try it](https://app-test-dev.riderlab.com.ar/) · [overview](https://github.com/NicolasQuirogaweb/riderlab). Built agentically with Claude Code: parallel agents, project skills, Chrome DevTools MCP and reviewed stacked PRs. *React 19 · TypeScript · Tailwind v4 · Konva · NestJS · PostgreSQL* — code in a private Bitbucket repo
-- **Zenit DC** — management PWA that replaces Excel, WhatsApp and paper for a construction company. Paid client project, MVP delivered to the client. *Next.js 16 · Supabase · Row Level Security · GitHub Actions* — code in a private Bitbucket repo
+- **Zenit DC** — management PWA that replaces Excel, WhatsApp and paper for a construction company. Paid client project, MVP delivered to the client. *Next.js 16 · Supabase · Row Level Security · GitHub Actions* — private repo
 
 ## ⭐ Featured projects
 
